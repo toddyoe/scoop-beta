@@ -1,19 +1,17 @@
 {
-    "version": "0.2.8",
+    "version": "0.2.10",
     "description": "A native, local-first notes app and rich-text editor.",
     "homepage": "https://github.com/s1dashu/quiet-md",
     "license": "MIT",
-    "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.8/quiet-md-0.2.8-windows-x64-portable.zip",
-    "hash": "2990caa8e483a1ecd1236e2d93441cea7ae5b3cc830b5d44f16bbb71488068c9",
+    "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.10/quiet-md-0.2.10-windows-x64-portable.zip",
+    "hash": "0e27fbb3e637550b7aca4c5fc479ecd59ff363836bd871b48a6cf4dfc4831541",
     "shortcuts": [
         [
             "quiet_md.exe",
             "QuietMD"
         ]
     ],
-    "persist": [
-        "data"
-    ],
+    "persist": "data",
     "checkver": {
         "github": "https://github.com/s1dashu/quiet-md"
     },
