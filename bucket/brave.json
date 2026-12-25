@@ -1,6 +1,6 @@
 {
     "homepage": "https://brave.com",
-    "version": "1.103.55",
+    "version": "1.103.56",
     "description": "Secure, Fast & Private Web Browser with Adblocker (beta release)",
     "license": {
         "identifier": "Freeware,BSD-3-Clause,GPL-3.0-only,...",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.55/brave-origin-v1.103.55-win32-x64.zip",
-            "hash": "b26af2e3de5d430c3d72211731062cd80527e82fbb9f9cdc5abb4597e5c8c16c"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.103.56/brave-origin-v1.103.56-win32-x64.zip",
+            "hash": "b3c58b18c1674ccc813b8587e26f073e59d206e32ad31e78e2a64908ea39a408"
         }
     },
     "bin": [
