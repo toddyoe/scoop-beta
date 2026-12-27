@@ -1,12 +1,12 @@
 {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "description": "A lightweight, fast and open-source Markdown editor built with Tauri and Rust.",
     "homepage": "https://github.com/tizuio/TizuMark",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tizuio/TizuMark/releases/download/v1.3.0/TizuMark_1.3.0_x64.exe#/TizuMark.exe",
-            "hash": "77dde7e200e498255c5e5784a68802309e5456dfc0c8670c12b2fa3715a2eb8d"
+            "url": "https://github.com/tizuio/TizuMark/releases/download/v1.4.0/TizuMark_1.4.0_x64.exe#/TizuMark.exe",
+            "hash": "46dbe5eb4fba1167e93a872cf6a9e00c90d0172f19b7a099006972c374374233"
         }
     },
     "bin": "TizuMark.exe",
