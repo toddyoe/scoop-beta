@@ -1,32 +1,37 @@
 {
-  "version": "0.3.40",
-  "description": "A Java language server written in Rust, with no JVM inside.",
-  "homepage": "https://github.com/l0ng-ai/java-analyzer",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.40/java-analyzer-windows-x86_64.zip",
-      "hash": "2a1ff87c633a93071a3e8842e03708ed24105633aec027fa3f1de14537f30bd6"
-    },
-    "arm64": {
-      "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.40/java-analyzer-windows-aarch64.zip",
-      "hash": "a0c09a2343cd0f669d54d03aba5c6f953efda81649d91a68760ae008efc3e835"
-    }
-  },
-  "bin": [["java-analyzer.exe", "java-analyzer"]],
-  "notes": "A JDK must be installed separately. java-analyzer will detect it automatically, or you can configure jdkHome.",
-  "checkver": "github",
-  "autoupdate": {
+    "version": "0.3.41",
+    "description": "A Java language server written in Rust, with no JVM inside.",
+    "homepage": "https://github.com/l0ng-ai/java-analyzer",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v$version/java-analyzer-windows-x86_64.zip"
-      },
-      "arm64": {
-        "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v$version/java-analyzer-windows-aarch64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.41/java-analyzer-windows-x86_64.zip",
+            "hash": "2da702d03ed26f81370b3c1abba2f24d959ab9b669466e7396f131723892adb4"
+        },
+        "arm64": {
+            "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v0.3.41/java-analyzer-windows-aarch64.zip",
+            "hash": "e78c3545482fb46f4c190c9cd44eb6685873b87878409a206a11c666ba41e54e"
+        }
     },
-    "hash": {
-      "url": "$url.sha256"
+    "bin": [
+        [
+            "java-analyzer.exe",
+            "java-analyzer"
+        ]
+    ],
+    "notes": "A JDK must be installed separately. java-analyzer will detect it automatically, or you can configure jdkHome.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v$version/java-analyzer-windows-x86_64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/l0ng-ai/java-analyzer/releases/download/v$version/java-analyzer-windows-aarch64.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
     }
-  }
 }
